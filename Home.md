@@ -41,31 +41,33 @@ see [[rust wishlist]]
 
 * separation of struct / impl, adding impls (like extention methods)
 
-# What I didn't Like about rust 
+# Why I don't use rust 
 
-* losing use of C++ knowledge. 
+* losing use of C++ knowledge.
+  - i can still get more done in C++ without an IDE due to familiarity
   - The advantages of moving to another language must offset the extra time spent scouring documentation for things I already know how to do in C++.
   - various changes mean you can't have 1:1 mapping with C++ library names
 
 * Lack of IDE integration 
-  - not a criticism of the language itself, just momentum.
-  - losing 'dot-autocomplete', 'jump-to-definition'
-  - ultimately to 'get stuff done', the IDE counts for more.
+  - not a criticism of the language itself, just down to userbase/momentum,
+  - key features: 'dot-autocomplete', 'jump-to-definition'
+  - ultimately to 'get stuff done', the IDE seems to count for more than the language.
 
 * Trait names being part of the namespacing
 * Traits being *compulsory*
   - given the compulsory directory-tree namespacing , it seems like overkill
-  - What I'd have preferred is you can just write 'impl Foo { fn .... }' and traits just bound these
+  - What I'd have preferred is you just write 'impl Foo { fn .... }' and traits gather these
   - cowboy::draw example.. why not just name the functions better when there is clash
     - clash will not be universal, because not all traits are used together.
     - over reserve short function names for 
-  - Having to name traits disrupts my workflow, I want to think about functions only.
-    - end up making some single-function traits
+    - important/popular libraries would be tested together and clashes emerge quickly.
+  - Having to name traits disrupts my mental flow, I want to think about functions only.
+    - end up making single-function traits
   - I find adhoc overloading for C++ maths types very convenient.
 
 * Module system
-  - very dissapointing after the promise of escaping header-files
-  - combined with traits, deep names pacing feels like overkill
+  - very dissapointing after the promise of escaping C++ header-files
+  - combined with traits, compulsory universal deep name spacing feels like overkill
   - mental swap of absolute and relative paths 
   - can't quite remember what the optimum way of making a common set of 'usings' is (super::* ??)
   - Seemed to make moving code between locations very hard.
