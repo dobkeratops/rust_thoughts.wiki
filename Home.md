@@ -1,6 +1,6 @@
-see [[potential workarounds]]
-see [[rust wishlist]]
-see [[https://github.com/dobkeratops/compiler]], my own attempt at 'my perfect language' , but a single-user language is un-economical. I can use this to illustrate ideas.
+- see [[potential workarounds]], are there workflows that will fix it for me?
+- see [[rust wishlist]], the features I would like to see added
+- see [[https://github.com/dobkeratops/compiler]], my own attempt at 'my perfect language' , but a single-user language is un-economical. I can use this to illustrate ideas.
 
 # What I like about Rust over C++:-
 
