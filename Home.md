@@ -39,20 +39,30 @@
 
 * Idea that safety would make collaboration easier
   - easier to trust remote contributions with more errors eliminated by the compiler.
+  - safe/unsafe blocks are a really nice idea.
 
 * separation of struct / impl, adding impls (like extention methods)
 
 # Why I don't use rust 
 
+* productivity: safety vs rapid development:
+  - i need to write debug code *anyway*, e.g. visualisation of intermediate states, making sure encoders and decoders match.
+  - when these things work it's much less likely there are memory problems.
+  - memory problems are nowhere near my biggest issue.
+  - the biggest issue is navigation and higher level logic.
+  - C++11, C++1y closes the gap a little (if you use smart pointers and refs..)
+  - even using raw pointers in an encapsulated manner isn't so different to safe/unsafe blocks.
+
 * losing use of C++ knowledge.
   - i can still get more done in C++ without an IDE due to familiarity
   - The advantages of moving to another language must offset the extra time spent scouring documentation for things I already know how to do in C++.
   - various changes mean you can't have 1:1 mapping with C++ library names
+  - learning libraries is sometimes more important than learning a language.
 
 * Lack of IDE integration 
   - not a criticism of the language itself, just down to userbase/momentum,
   - key features: 'dot-autocomplete', 'jump-to-definition'
-  - ultimately to 'get stuff done', the IDE seems to count for more than the language.
+  - ultimately to 'get stuff done', these IDE features seems to count for more than the language.
 
 * Trait names being part of the namespacing
 * Traits being *compulsory*
