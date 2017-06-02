@@ -1,5 +1,5 @@
 * Placeholder Identifier, 
-  - inspired by [haskel holes workflow](https://ghc.haskell.org/trac/ghc/wiki/Holes https://www.youtube.com/watch?v=52VsgyexS8Q) but for identifiers rather than types.
+** inspired by [haskel holes workflow](https://ghc.haskell.org/trac/ghc/wiki/Holes https://www.youtube.com/watch?v=52VsgyexS8Q) but for identifiers rather than types.
 
 [see reddit discussion](https://www.reddit.com/r/rust/comments/4n6o9h/haskell_holes_workflow/)
 
