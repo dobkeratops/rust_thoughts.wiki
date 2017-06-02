@@ -71,3 +71,5 @@
   - unusual but quite intuitive, and some other languages do it.
     - [see python support](http://book.pythontips.com/en/latest/for_-_else.html)
 
+* Unbounded types map to an 'everything' or 'unspecified' trait *automatically* ?
+   - could be filled out by a compiler plugin for my lazy workflow idea?
