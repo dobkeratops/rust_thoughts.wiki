@@ -4,6 +4,8 @@
 
     - [see reddit discussion](https://www.reddit.com/r/rust/comments/4n6o9h/haskell_holes_workflow/)
 
+  - 'ask-the-compiler' workflow until IDE support is better.
+
   - e.g.  write   let x:Foo = _(y);
     - the compiler will fill '_' with a placeholder identifier, and proceed to type check assuming it works
     - it will type check as far as possible
@@ -14,6 +16,9 @@
     - maybe *all* unmatched symbols could be treated the same way, then the given characters used to narrow suggestions
 
   - combined with it's type-inference it could do some things 'dot-autocomplete' can't.
+
+  - Could also allow new IDE tools
+    -imagine the IDE collecting the suggestions and putting them in dropdown menus from the placeholders 
 
 * Allow Whole program type inference
 
