@@ -53,10 +53,13 @@
 
 * Simplified C FFI naming convention
 
-  - could we have a way to automatically map this naming convention:-
-  - extern "C" Typename_functionname(Typename*,...)
-  - == struct Typename{..} ; impl Typename { fn functionname(&self) }
-  - (then encourage other languages to do the same)
+  - could we have a way to automatically map this simple naming convention:-
+    - extern "C" Typename_functionname(Typename*,...)
+    - == struct Typename{..} ; impl Typename { fn functionname(&self) }
+  - Then encourage other languages to do the same .. Go,D, maybe even C++ itself..
+
+  - maybe there would be a nice way to generate mappings to allocation/creation/destructor/de-init calls
+  - (or is there a macro way to do this??)
 
 * Method macros
   - [see reddit discussion](https://www.reddit.com/r/rust/comments/6eegy3/macros_method_call_syntax/)
