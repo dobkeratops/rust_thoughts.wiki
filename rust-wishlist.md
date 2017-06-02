@@ -76,3 +76,8 @@
 
 * Unbounded types map to an 'everything' or 'unspecified' trait *automatically* ?
    - could be filled out by a compiler plugin for my lazy workflow idea?
+
+
+* alternate impl syntax
+   - <code>impl Typename<X,Y> : TraitName { fn foo(&self,x:X,y:Y){..}  }</code>
+   - the swap in order between impl Trait for Type { .. } and the order in which the types appear is irritating. it's also more symmetrical with the impl Type {..}.   this was the original syntax, they shouldn't have changed it.
