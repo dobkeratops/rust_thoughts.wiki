@@ -9,23 +9,27 @@ see [[rust wishlist]]
   - 'everything is an expression'
   - immutable by default
 
-* type inference
-  - back in C++ I definitely notice it's limitation of forward-only
-    - especially with 
-
 * Match
   - combined with the above.. this is absolutely amazing
+
+* 2way type inference
+  - back in C++ I definitely notice it's limitation of forward-only
+    - especially with 
+  - ( i wish C++ had 'decltype(return)' at least..)
+
+* Macro system
+  - handling reflection use cases, writing serializers,bindings to shader params etc in C++ is so annoying
+
+* Move semantics seem more natural having been in the language from the start.
+  - vs std::move() malarkey in C++
 
 * Tagged unions
   - great for message passing code etc.
 
 * no header files
 
-* Macro system
-  - handling reflection use cases, writing serializers,bindings to shader params etc in C++ is so annoying
-
-* trait / vtable symmetry
-  - neat re-use.
+* trait generic-bounds / trait-object vtable symmetry
+  - neat concept.
 
 * a few other syntax tweaks
   - tuples for multiple return values/parameter grouping without needing to always name structs
@@ -62,7 +66,7 @@ see [[rust wishlist]]
 * Module system
   - very dissapointing after the promise of escaping header-files
   - combined with traits, deep names pacing feels like overkill
-  - mental swap of absolute and relative paths ( I can't remember which is which off hand)
+  - mental swap of absolute and relative paths 
   - can't quite remember what the optimum way of making a common set of 'usings' is (super::* ??)
   - Seemed to make moving code between locations very hard.
 
@@ -73,7 +77,7 @@ see [[rust wishlist]]
 * Some conventions stab me in the eye
   - repurposing 'new' as name of constructor instead of an allocation operator.. should have kept it as a potential keyword and gone with 'init','create' or whatever, even T() seemed to actually work since the syntax between type & functions is unambiguous T{..i'm a struct init}  T(.. i'm a function call..)
 
-  - snake_case_stuff .. i like camelcase aswell
+  - snake_case_stuff .. I like camelcase aswell
     - reverting to simple editors , I'm drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
 
 * float/ord issue
