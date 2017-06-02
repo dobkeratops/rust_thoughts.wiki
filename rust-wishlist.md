@@ -64,3 +64,8 @@
   - $self:expr ...
 
 * Option for traits to not feature in their function's namespace, or allow 'plain impls' to be reachable in generic code?
+
+* For .. else  , break with return value
+  - complete the idea that 'every block is an expression'.
+  - unusual but quite intuitive, and some other languages do it.
+    - [see python support](http://book.pythontips.com/en/latest/for_-_else.html)
