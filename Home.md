@@ -27,7 +27,7 @@
 * separation of struct / impl, adding impls (like extention methods)
 
 # What I didn't Like about rust 
-see [workarounds]
+see [[potential workarounds]]
 
 * losing use of C++ knowledge. 
   - The advantages of moving to another language must offset the extra time spent scouring documentation for things I already know how to do in C++.
@@ -47,6 +47,7 @@ see [workarounds]
     - over reserve short function names for 
   - Having to name traits disrupts my workflow, I want to think about functions only.
     - end up making some single-function traits
+  - I find adhoc overloading for C++ maths types very convenient.
 
 * Module system
   - very dissapointing after the promise of escaping header-files
