@@ -1,11 +1,12 @@
 * Placeholder Identifier, 
+  - lack of IDE hence difficulty of finding library code is my biggest reason not to use rust today.
+  - so improve 'ask-the-compiler' workflow until (harder) IDE support is better.
+    - combined with it's type-inference it could do many things 'dot-autocomplete' can't.
+
   - inspired by [haskel holes workflow](https://ghc.haskell.org/trac/ghc/wiki/Holes) [see youtube](https://www.youtube.com/watch?v=52VsgyexS8Q) 
     - but for identifiers rather than types.
 
     - [see reddit discussion](https://www.reddit.com/r/rust/comments/4n6o9h/haskell_holes_workflow/)
-
-  - 'ask-the-compiler' workflow until IDE support is better.
-    - combined with it's type-inference it could do many things 'dot-autocomplete' can't.
 
   - e.g.  write   let x:Foo = _(y);
     - the compiler will fill '_' with a placeholder identifier, and proceed to type check assuming it works
@@ -69,3 +70,4 @@
   - complete the idea that 'every block is an expression'.
   - unusual but quite intuitive, and some other languages do it.
     - [see python support](http://book.pythontips.com/en/latest/for_-_else.html)
+
