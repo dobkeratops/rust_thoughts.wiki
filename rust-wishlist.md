@@ -25,3 +25,13 @@
 
   - just disable the borrow checker (or reduce it to 'warning')
   - for rapid prototyping, also sometimes code is safe but not provably safe line by line.
+
+
+* Simplified C FFI naming convention
+
+  - could we have a way to automatically map this naming convention:-
+    - extern "C" Typename_functionname(Typename*,...)
+    - == struct Typename{..} ; impl Typename { fn functionname(&self) }
+  - (then encourage other languages to do the same)
+
+
