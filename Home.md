@@ -1,3 +1,6 @@
+see [[potential workarounds]]
+see [[rust wishlist]]
+
 # What I like about Rust over C++:-
 
 * nice blend of functional & OOP feel
@@ -31,7 +34,6 @@
 * separation of struct / impl, adding impls (like extention methods)
 
 # What I didn't Like about rust 
-see [[potential workarounds]]
 
 * losing use of C++ knowledge. 
   - The advantages of moving to another language must offset the extra time spent scouring documentation for things I already know how to do in C++.
