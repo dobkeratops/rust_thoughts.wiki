@@ -15,6 +15,19 @@
 
   - combined with it's type-inference it could do some things 'dot-autocomplete' can't.
 
+* Allow Whole program type inference
+
+  - would cut down on the noise for writing small helper functions,
+  - yes it doesn't scale but surely you can always go back and add the types/constraints later when needed
+  - what about full inference internally to a module
+  - I follow the logic that types for most signatures is the best compromise, but sometime it would help
+  - Don't want to mentally switch between functions and macros for small helpers; one interface does both jobs.
+
+* Global unsafe compiler flag
+
+  - just disable the borrow checker (or reduce it to 'warning')
+  - for rapid prototyping, also sometimes code is safe but not provably safe line by line.
+
 
 * IDE support
   - dot-autocomplete/jump-to-def for productivity when working with big libraries and sourcebases
@@ -26,20 +39,10 @@
 
 * Default parameters, keyword arguments
 
+  - [see reddit discussion](https://www.reddit.com/r/rust/comments/1zpzql/curryingpartial_function_application_or_trailing/)
   - Used to having at least trailing defaults in C++,
   - Very Envious of named parameters in other languages and rusts' fresh syntax space can surely support it.
   - very useful for GUI frameworks, AI frameworks.
-
-* Full program type inference
-
-  - would cut down on the noise for writing small helper functions,
-  - yes it doesn't scale but surely you can always go back and add the types/constraints later when needed
-  - what about full inference internally to a module
-
-* Global unsafe flag
-
-  - just disable the borrow checker (or reduce it to 'warning')
-  - for rapid prototyping, also sometimes code is safe but not provably safe line by line.
 
 
 * Simplified C FFI naming convention
@@ -50,7 +53,7 @@
   - (then encourage other languages to do the same)
 
 * Method macros
-
+  - [see reddit discussion](https://www.reddit.com/r/rust/comments/6eegy3/macros_method_call_syntax/)
   - rust macros are awesome,
   - if intended not as a 'hack' , would be nice for symmetry with method call syntax.
   - $self:expr ...
