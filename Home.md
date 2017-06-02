@@ -77,10 +77,15 @@ see [[rust wishlist]]
   - back to incentive to 'roll own stuff' for control, if you cant transparently extend the work of others
 
 * Some conventions stab me in the eye
-  - repurposing 'new' as name of constructor instead of an allocation operator.. should have kept it as a potential keyword and gone with 'init','create' or whatever, even T() seemed to actually work since the syntax between type & functions is unambiguous T{..i'm a struct init}  T(.. i'm a function call..)
+  - repurposing 'new' as name of constructor instead of an allocation operator.. s
+    -should have kept it as a potential keyword and gone with 'init','create' or whatever, 
+    - even T() seemed to actually work since the syntax between type & functions is unambiguous
+      - Foo{..i'm a struct init}    
+      - Foo(.. i'm a function call..)
 
   - snake_case_stuff .. I like camelcase aswell
     - reverting to simple editors , I'm drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
+  - whats going on with 'box'ing operator.. intuition suggests it should be possible to extend a new-like keyword (like placement new on steroids)
 
 * float/ord issue
   - need a type which is 'non-nan-float'
