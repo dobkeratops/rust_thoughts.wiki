@@ -1,0 +1,27 @@
+* Default parameters, keyword arguments
+
+  - Used to having at least trailing defaults in C++,
+  - Very Envious of named parameters in other languages and rusts' fresh syntax space can surely support it.
+  - very useful for GUI frameworks, AI frameworks.
+
+* Full program type inference
+
+  - would cut down on the noise for writing small helper functions,
+  - yes it doesn't scale but surely you can always go back and add the types/constraints later when needed
+  - what about full inference internally to a module
+
+* Placeholder Identifier
+
+  - e.g.  write   let x:Foo = _(y);
+    - the compiler will fill '_' with a placeholder identifier, and proceed to type check assuming it works
+    - it will type check as far as possible
+    - then it will report the signature of '_', and potential symbols that match.
+
+  - variations on the suggestion
+    - if '_' is deemed too useful/overused, it could be a compiler option with given symbol
+    - maybe *all* unmatched symbols could be treated the same way, then the given characters used to narrow suggestions
+
+* Global unsafe flag
+
+  - just disable the borrow checker (or reduce it to 'warning')
+  - for rapid prototyping, also sometimes code is safe but not provably safe line by line.
