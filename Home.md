@@ -79,10 +79,12 @@
 
 * Some conventions stab me in the eye
   - repurposing 'new' as name of constructor instead of an allocation operator.. s
+    -e.g. writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at 'tuple structs' instead.
     -should have kept it as a potential keyword and gone with 'init','create' or whatever, 
     - even T() seemed to actually work since the syntax between type & functions is unambiguous
-      - Foo{..i'm a struct init}    
+      - Foo{..i'm a struct init..}    
       - Foo(.. i'm a function call..)
+      - as it's unambiguous with a context-free-grammar, an editor can also syntax highlight it to make it even more visually obvious.
 
   - snake_case_stuff .. I like camelcase aswell
     - reverting to simple editors , I'm drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
