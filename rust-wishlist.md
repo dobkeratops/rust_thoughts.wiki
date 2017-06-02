@@ -1,16 +1,17 @@
 * Placeholder Identifier, 
-  - inspired by [haskel holes workflow](https://ghc.haskell.org/trac/ghc/wiki/Holes https://www.youtube.com/watch?v=52VsgyexS8Q) but for identifiers rather than types.
+  - inspired by [haskel holes workflow](https://ghc.haskell.org/trac/ghc/wiki/Holes https://www.youtube.com/watch?v=52VsgyexS8Q) 
+    - but for identifiers rather than types.
 
-[see reddit discussion](https://www.reddit.com/r/rust/comments/4n6o9h/haskell_holes_workflow/)
+    - [see reddit discussion](https://www.reddit.com/r/rust/comments/4n6o9h/haskell_holes_workflow/)
 
   - e.g.  write   let x:Foo = _(y);
-  - the compiler will fill '_' with a placeholder identifier, and proceed to type check assuming it works
-  - it will type check as far as possible
-  - then it will report the signature of '_', and potential symbols that match.
+    - the compiler will fill '_' with a placeholder identifier, and proceed to type check assuming it works
+    - it will type check as far as possible
+    - then it will report the signature of '_', and potential symbols that match.
 
   - variations on the suggestion:-
-  - if '_' is deemed too useful/overused, it could be a compiler option with given symbol
-  - maybe *all* unmatched symbols could be treated the same way, then the given characters used to narrow suggestions
+    - if '_' is deemed too useful/overused, it could be a compiler option with given symbol
+    - maybe *all* unmatched symbols could be treated the same way, then the given characters used to narrow suggestions
 
   - combined with it's type-inference it could do some things 'dot-autocomplete' can't.
 
