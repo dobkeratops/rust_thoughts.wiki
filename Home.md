@@ -8,6 +8,10 @@
 
 * Match
   - combined with the above.. this is absolutely amazing
+
+* Tagged unions
+  - great for message passing code etc.
+
 * no header files
 
 * Macro system
