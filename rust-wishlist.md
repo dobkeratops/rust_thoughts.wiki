@@ -1,3 +1,7 @@
+* Compile time checked version of 'unimplemented!()' or 'unreachable!()'
+  - if a function who's body is just this is called, give the error at compile-time
+  - for my 'trait over-estimate' idea (make kitchen sink traits,'everything trait' then implement a subset)
+
 * Default parameters, keyword arguments
 
   - Used to having at least trailing defaults in C++,
@@ -34,4 +38,8 @@
     - == struct Typename{..} ; impl Typename { fn functionname(&self) }
   - (then encourage other languages to do the same)
 
+* Method macros
 
+  - rust macros are awesome,
+  - if intended not as a 'hack' , would be nice for symmetry with method call syntax.
+  - $self:expr ...
