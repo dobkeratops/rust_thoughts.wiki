@@ -27,7 +27,7 @@
 * [Tagged unions](https://en.wikipedia.org/wiki/Tagged_union)
   - great for message-passing code etc.
 
-* no [header files](https://en.wikipedia.org/wiki/Header files)
+* no [header files](https://en.wikipedia.org/wiki/Header_files)
 
 * [trait](https://doc.rust-lang.org/book/traits.html) generic type bounds / [trait-object vtable](https://doc.rust-lang.org/book/trait-objects.html)  symmetry
   - neat idea.
