@@ -4,7 +4,7 @@
 
 # What I like about Rust over C++:-
 
-* nice blend of functional & OOP feel
+* nice blend of [functional](https://en.wikipedia.org/wiki/Functional_programming) & [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming) feel
   - Nice lambda syntax
   - inlineable lambdas can still be typed
   - 'everything is an expression'
@@ -84,21 +84,23 @@
   - can't quite remember what the optimum way of making a common set of 'usings' is (super::* ??)
   - Seemed to make moving code between locations very hard.
 
-* 'can't implement other crate types for other crates'
+* 'can't implement other crate traits for other crate types crates' / trait impl restrictions
   - seemed to restrict extendability
   - back to incentive to 'roll own stuff' for control, if you cant transparently extend the work of others
+  - behaviour I'm after is C++ with UFCS
 
 * Some conventions stab me in the eye
-  - repurposing 'new' as name of constructor instead of an allocation operator.. s
-    -e.g. writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at 'tuple structs' instead.
+  - repurposing 'new' as name of constructor instead of an allocation operator.. 
+    -e.g. writing <code>Vec3::new(x,y,z)</code> is absolutely grotesque and had me looking at 'tuple structs' instead.
+      - 
     -should have kept it as a potential keyword and gone with 'init','create' or whatever, 
     - even T() seemed to actually work since the syntax between type & functions is unambiguous
       - Foo{..i'm a struct init..}    
       - Foo(.. i'm a function call..)
       - as it's unambiguous with a context-free-grammar, an editor can also syntax highlight it to make it even more visually obvious.
 
-  - snake_case_stuff .. I like camelcase aswell
-    - reverting to simple editors , I'm drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
+  - snake_case_stuff .. I like camelcase
+    - and when reverting to simple editors , I'm also still drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
   - whats going on with 'box'ing operator.. intuition suggests it should be possible to extend a new-like keyword (like placement new on steroids)
 
 * float/ord issue
