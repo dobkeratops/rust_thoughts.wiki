@@ -60,7 +60,7 @@
   - various changes mean you can't have 1:1 mapping with C++ library names
   - learning libraries is sometimes more important than learning a language.
 
-* Lack of IDE integration 
+* Lack of [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) integration 
   - not a criticism of the language itself, just down to userbase/momentum,
   - key features: 'dot-autocomplete', 'jump-to-definition'
   - ultimately to 'get stuff done', these IDE features seems to count for more than the language.
