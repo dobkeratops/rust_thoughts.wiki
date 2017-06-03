@@ -47,6 +47,7 @@
 # Why I don't use Rust 
 
 * productivity: safety vs rapid development:
+  - [explained very well by jonathan blow's critique of rust in his ideas on a language for games](https://www.youtube.com/watch?v=TH9VCN6UkyQ&list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
   - i need to write 'debug code' *anyway*, e.g. visualisation of intermediate states, making sure encoders and decoders match.
   - when these things work it's much less likely there are memory problems.
   - [memory problem/pointer bugs](https://en.wikipedia.org/wiki/Dangling_pointer) are nowhere near my biggest issue.
