@@ -15,7 +15,7 @@
 
 * [2way type inference](https://en.wikipedia.org/wiki/Hindley–Milner_type_system)
   - back in C++ I definitely notice it's limitation of forward-only
-    - especially with 
+    - especially when passing lambdas functions 
   - ( i wish C++ had 'decltype(return)' at least..)
 
 * [Rust Macro system](https://doc.rust-lang.org/book/macros.html)
