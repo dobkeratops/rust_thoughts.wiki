@@ -51,7 +51,7 @@
   - very useful for GUI frameworks, AI frameworks.
 
 
-* Simplified C FFI naming convention
+* C fake OOP naming convention in the FFI
 
   - could we have a way to automatically map this simple naming convention:-
     - extern "C" Typename_functionname(Typename*,...)
@@ -59,7 +59,8 @@
   - Then encourage other languages to do the same .. Go,D, maybe even C++ itself..
 
   - maybe there would be a nice way to generate mappings to allocation/creation/destructor/de-init calls
-  - (or is there a macro way to do this??)
+  - (or is there a macro way to do this??) 
+  - At the moment, C FFI is the lowest-common-denominator for interfacing C/C++ <-> Rust, this would be one step up
 
 * Method macros
   - [see reddit discussion](https://www.reddit.com/r/rust/comments/6eegy3/macros_method_call_syntax/)
@@ -70,12 +71,14 @@
 * Option for traits to not feature in their function's namespace, or allow 'plain impls' to be reachable in generic code?
 
 * For .. else  , break with return value
+  - similar to this request ,[see discussion](https://github.com/rust-lang/rfcs/issues/545)
   - complete the idea that 'every block is an expression'.
   - unusual but quite intuitive, and some other languages do it.
     - [see python support](http://book.pythontips.com/en/latest/for_-_else.html)
 
 * Unbounded types map to an 'everything' or 'unspecified' trait *automatically* ?
    - could be filled out by a compiler plugin for my lazy workflow idea?
+   - this trait could be empty by default if you don't want standard rust code using it.
 
 
 * alternate impl syntax
