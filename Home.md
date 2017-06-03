@@ -94,8 +94,7 @@
 
 * Some conventions stab me in the eye
   - repurposing 'new' as name of constructor instead of an allocation operator.. 
-    - e.g. writing <code>Vec3::new(x,y,z)</code> is absolutely grotesque and had me looking at 'tuple structs' instead.
-      - 
+    - for example, writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at 'tuple structs' instead.
     - should have kept it as a potential keyword and gone with 'init','create' or whatever, 
     - even T() seemed to actually work since the syntax between type & functions is unambiguous
       - Foo{..i'm a struct init..}    
