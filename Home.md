@@ -93,17 +93,18 @@
   - behaviour I'm after is C++ with [UFCS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4174.pdf)
 
 * Some conventions stab me in the eye
-  - repurposing 'new' as name of constructor instead of an allocation operator.. 
+  - repurposing 'new' as name of [constructor](https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)) instead of an [allocation operator](http://en.cppreference.com/w/cpp/memory/new/operator_new).. 
     - for example, writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at 'tuple structs' instead.
-    - should have kept it as a potential keyword and gone with 'init','create' or whatever, 
+    - IMO, should have kept it as a potential [keyword](https://en.wikipedia.org/w/index.php?title=Keyword_(computer_programming)&redirect=no) and gone with 'init','create' or whatever, 
     - even T() seemed to actually work since the syntax between type & functions is unambiguous
       - Foo{..i'm a struct init..}    
       - Foo(.. i'm a function call..)
-      - as it's unambiguous with a context-free-grammar, an editor can also syntax highlight it to make it even more visually obvious.
+      - as it's unambiguous with a [context-free-grammar](https://en.wikipedia.org/wiki/Context-free_grammar), an editor can also syntax highlight it to make it even more visually obvious.
 
   - snake_case_stuff .. I like CamelCase
-    - and when reverting to simple editors , I'm also still drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
+    - and when reverting to simple editors(e.g. [emacs](https://en.wikipedia.org/wiki/Emacs)) , I'm also still drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
   - whats going on with 'box'ing operator.. intuition suggests it should be possible to extend a new-like keyword (like placement new on steroids)
 
-* float/ord issue
-  - need a type which is 'non-nan-float'
+* float/[Ord](https://doc.rust-lang.org/std/cmp/trait.Ord.html) issue
+  - need a type which is 'non-[NaN](https://en.wikipedia.org/wiki/NaN)-float'
+  - see also [partial ord](https://doc.rust-lang.org/std/cmp/trait.PartialOrd.html)
