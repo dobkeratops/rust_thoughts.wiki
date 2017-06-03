@@ -96,7 +96,7 @@
 
 * Some conventions stab me in the eye
   - repurposing 'new' as name of [constructor](https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)) instead of an [allocation operator](http://en.cppreference.com/w/cpp/memory/new/operator_new).. 
-    - for example, writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at 'tuple structs' instead.
+    - for example, writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at '[tuple structs](https://doc.rust-lang.org/book/structs.html#tuple-structs)' instead.
     - IMO, should have kept it as a potential [keyword](https://en.wikipedia.org/w/index.php?title=Keyword_(computer_programming)&redirect=no) and gone with 'init','create' or whatever, 
     - even T() seemed to actually work since the syntax between type & functions is unambiguous
       - Foo{..i'm a struct init..}    
