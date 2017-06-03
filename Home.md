@@ -7,6 +7,7 @@
 * nice blend of [functional](https://en.wikipedia.org/wiki/Functional_programming) & [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming) feel
   - Nice [lambda](https://en.wikipedia.org/wiki/Anonymous_function) syntax
   - inlineable lambdas can still be typed
+     - [see details](https://doc.rust-lang.org/book/closures.html)
   - '[everything is an expression](https://en.wikipedia.org/wiki/Expression-oriented_programming_language)'
   - [immutable](https://en.wikipedia.org/wiki/Immutable_object) by default
 
