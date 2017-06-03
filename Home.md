@@ -66,6 +66,8 @@
   - not a criticism of the language itself, just down to userbase/momentum,
   - key features: 'dot-autocomplete', 'jump-to-definition'
   - ultimately to 'get stuff done', these IDE features seems to count for more than the language.
+  - [see discussion](https://www.reddit.com/r/rust/comments/6f06ql/rust_ide/)
+    - perhaps plugins for the [xi editor](https://github.com/google/xi-editor) could result in an all-rust IDE
 
 * Trait names being part of the namespacing
 * Traits being *compulsory*
