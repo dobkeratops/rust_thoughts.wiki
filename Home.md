@@ -54,6 +54,7 @@
   - even using raw pointers in an encapsulated manner isn't so different to safe/unsafe blocks.
 
 * losing use of C++ knowledge.
+  - even though I conceptually prefer <code>ident:type</code>, i still read <code>type ident</code> 
   - i can still get more done in C++ without an IDE due to familiarity
   - The advantages of moving to another language must offset the extra time spent scouring documentation for things I already know how to do in C++.
   - various changes mean you can't have 1:1 mapping with C++ library names
