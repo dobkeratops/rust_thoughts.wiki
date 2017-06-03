@@ -48,10 +48,11 @@
 * productivity: safety vs rapid development:
   - i need to write 'debug code' *anyway*, e.g. visualisation of intermediate states, making sure encoders and decoders match.
   - when these things work it's much less likely there are memory problems.
-  - memory problems are nowhere near my biggest issue.
-  - the biggest issue is navigation and higher level logic.
+  - [memory problem/pointer bugs](https://en.wikipedia.org/wiki/Dangling_pointer) are nowhere near my biggest issue.
+  - the biggest issue is navigation and getting complex logic right.
   - C++11, C++1y closes the gap a little (if you use smart pointers and refs..)
-  - even using raw pointers in an encapsulated manner isn't so different to safe/unsafe blocks.
+    - see [modern c++](https://herbsutter.com/elements-of-modern-c-style/)
+  - maybe using [raw pointers](https://en.wikipedia.org/w/index.php?title=Raw_pointer) in an [encapsulated manner](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) isn't so different to safe/unsafe blocks.
 
 * losing use of C++ knowledge.
   - even though I conceptually prefer <code>ident:type</code>, i still read <code>type ident</code> 
