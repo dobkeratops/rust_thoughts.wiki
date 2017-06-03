@@ -2,51 +2,51 @@
 - see [[rust wishlist]], the features I would like to see added
 - see [[https://github.com/dobkeratops/compiler]], my own attempt at 'my perfect language' , but a single-user language is un-economical. I can use this to illustrate ideas.
 
-# What I like about Rust over C++:-
+# What I like about [Rust](https://www.rust-lang.org/en-US/) over [C++](https://en.wikipedia.org/wiki/C%2B%2B):-
 
 * nice blend of [functional](https://en.wikipedia.org/wiki/Functional_programming) & [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming) feel
-  - Nice lambda syntax
+  - Nice [lambda](https://en.wikipedia.org/wiki/Anonymous_function) syntax
   - inlineable lambdas can still be typed
-  - 'everything is an expression'
-  - immutable by default
+  - '[everything is an expression](https://en.wikipedia.org/wiki/Expression-oriented_programming_language)'
+  - [immutable](https://en.wikipedia.org/wiki/Immutable_object) by default
 
-* Match
+* [Match](https://doc.rust-lang.org/book/match.html)
   - combined with the above.. this is absolutely amazing
 
-* 2way type inference
+* [2way type inference](https://en.wikipedia.org/wiki/Hindley–Milner_type_system)
   - back in C++ I definitely notice it's limitation of forward-only
     - especially with 
   - ( i wish C++ had 'decltype(return)' at least..)
 
-* Macro system
-  - handling reflection use cases, writing serializers,bindings to shader params etc in C++ is so annoying
+* [Rust Macro system](https://doc.rust-lang.org/book/macros.html)
+  - handling reflection style use cases, writing serializers,bindings to shader params etc in C++ is so annoying
 
-* Move semantics seem more natural having been in the language from the start.
-  - vs std::move() malarkey in C++
+* [Move semantics](https://en.wikipedia.org/wiki/C%2B%2B11#Rvalue_references_and_move_constructors) seem more natural having been in the language from the start.
+  - vs <code>std::move()</code> malarkey in C++
 
-* Tagged unions
-  - great for message passing code etc.
+* [Tagged unions](https://en.wikipedia.org/wiki/Tagged_union)
+  - great for message-passing code etc.
 
-* no header files
+* no [header files](https://en.wikipedia.org/wiki/Header files)
 
-* trait generic-bounds / trait-object vtable symmetry
-  - neat concept.
+* [trait](https://doc.rust-lang.org/book/traits.html) generic type bounds / [trait-object vtable](https://doc.rust-lang.org/book/trait-objects.html)  symmetry
+  - neat idea.
 
 * a few other syntax tweaks
-  - tuples for multiple return values/parameter grouping without needing to always name structs
-  - fn foo() is very easy to grep
-  - better use of [] r.e. array initialisers
+  - [tuples](http://rustbyexample.com/primitives/tuples.html) for multiple return values/parameter grouping without needing to always name structs
+  - <code>fn foo()</code> is very easy to grep
+  - better use of [] r.e. [array initialisers](http://rustbyexample.com/primitives/array.html)
 
 * Idea that safety would make collaboration easier
   - easier to trust remote contributions with more errors eliminated by the compiler.
-  - safe/unsafe blocks are a really nice idea.
+  - safe/[unsafe](https://doc.rust-lang.org/book/unsafe.html) blocks are a really nice idea.
 
-* separation of struct / impl, adding impls (like extention methods)
+* separation of <code>struct</code> / <code>impl</code>, adding impls (like [extention methods](https://en.wikipedia.org/wiki/Extension_method))
 
-# Why I don't use rust 
+# Why I don't use Rust 
 
 * productivity: safety vs rapid development:
-  - i need to write debug code *anyway*, e.g. visualisation of intermediate states, making sure encoders and decoders match.
+  - i need to write 'debug code' *anyway*, e.g. visualisation of intermediate states, making sure encoders and decoders match.
   - when these things work it's much less likely there are memory problems.
   - memory problems are nowhere near my biggest issue.
   - the biggest issue is navigation and higher level logic.
@@ -67,17 +67,20 @@
 
 * Trait names being part of the namespacing
 * Traits being *compulsory*
+  - [see discussion](https://www.reddit.com/r/rust/comments/2n6ixn/abstract_algebra_traits_escaping_the_paramter_hell/)
   - given the compulsory directory-tree namespacing , it seems like overkill
   - What I'd have preferred is you just write 'impl Foo { fn .... }' and traits gather these
-  - cowboy::draw example.. why not just name the functions better when there is clash
+  - <code>cowboy::draw</code> example.. why not just name the functions better when there is clash
     - clash will not be universal, because not all traits are used together.
     - over reserve short function names for 
     - important/popular libraries would be tested together and clashes emerge quickly.
   - Having to name traits disrupts my mental flow, I want to think about functions only.
     - end up making single-function traits
-  - I find adhoc overloading for C++ maths types very convenient.
+  - I find adhoc operator & [function overloading](https://en.wikipedia.org/wiki/Function_overloading) for C++ maths types very convenient. 
 
-* Module system
+* [Rust's Module system](https://doc.rust-lang.org/book/crates-and-modules.html)
+  - [see discussion](https://users.rust-lang.org/t/the-rust-module-system-is-too-confusing/8715)
+  - [see discussion](https://gist.github.com/DanielKeep/470f4e114d28cd0c8d43)
   - very dissapointing after the promise of escaping C++ header-files
   - combined with traits, compulsory universal deep name spacing feels like overkill
   - mental swap of absolute and relative paths 
@@ -87,7 +90,7 @@
 * 'can't implement other crate traits for other crate types crates' / trait impl restrictions
   - seemed to restrict extendability
   - back to incentive to 'roll own stuff' for control, if you cant transparently extend the work of others
-  - behaviour I'm after is C++ with UFCS
+  - behaviour I'm after is C++ with [UFCS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4174.pdf)
 
 * Some conventions stab me in the eye
   - repurposing 'new' as name of constructor instead of an allocation operator.. 
@@ -99,7 +102,7 @@
       - Foo(.. i'm a function call..)
       - as it's unambiguous with a context-free-grammar, an editor can also syntax highlight it to make it even more visually obvious.
 
-  - snake_case_stuff .. I like camelcase
+  - snake_case_stuff .. I like CamelCase
     - and when reverting to simple editors , I'm also still drawn to prefixedCamelCase for text-based autocomplete (e.g. as used by gl api)
   - whats going on with 'box'ing operator.. intuition suggests it should be possible to extend a new-like keyword (like placement new on steroids)
 
