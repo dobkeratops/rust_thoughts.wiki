@@ -48,24 +48,33 @@
 
 * productivity: safety vs rapid development:
   - [explained very well by jonathan blow's critique of rust in his ideas on a language for games](https://www.youtube.com/watch?v=TH9VCN6UkyQ&list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
-  - i need to write 'debug code' *anyway*, e.g. visualisation of intermediate states, making sure encoders and decoders match.
-  - when these things work it's much less likely there are memory problems.
+  - **i need to write 'debug code' anyway**, e.g. visualisation of intermediate states, making sure **encoders** and **decoders** match, making sure interactions of **events** are handled properly, etc. This is about logic, not memory problems. memory problems are comparatively easy to fix. 
+
+  - the extra 'noise' of rust makes writing debug code take much longer, hence doing overall suffers drag.. it seems actually worse than the 'noise' of C++.
+
+  - when the logic works correctly, it's much less likely there are memory problems.
   - [memory problem/pointer bugs](https://en.wikipedia.org/wiki/Dangling_pointer) are nowhere near my biggest issue.
-  - the biggest issue is navigation and getting complex logic right.
   - C++11, C++1y closes the gap a little (if you use smart pointers and refs..)
     - see [modern c++](https://herbsutter.com/elements-of-modern-c-style/)
   - maybe using [raw pointers](https://en.wikipedia.org/w/index.php?title=Raw_pointer) in an [encapsulated manner](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) isn't so different to safe/unsafe blocks.
 
 * losing use of C++ knowledge.
-  - even though I conceptually prefer <code>ident:type</code>, i still read <code>type ident</code> 
+  - even though I conceptually prefer <code>ident:type</code>, i still read/write <code>type ident</code> faster
   - i can still get more done in C++ without an IDE due to familiarity
   - The advantages of moving to another language must offset the extra time spent scouring documentation for things I already know how to do in C++.
-  - various changes mean you can't have 1:1 mapping with C++ library names
+  - various changes (overloading,trait namespacing) mean you can't have 1:1 mapping with C++ library names
   - learning libraries is sometimes more important than learning a language.
 
 * Lack of [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) integration 
   - not a criticism of the language itself, just down to userbase/momentum,
   - key features: 'dot-autocomplete', 'jump-to-definition'
+  - this is an 'online intelligent assistant' scouring documentation for you
+  - discovery (navigating complex APIs such as Vulkan) is one of the biggest issues in coding.
+    - you cannot remember everything, nor should you. you have an intuition of what you want to do, then the language/compiler helps you fill in the details.
+    -overloading and conversion operators allow C++ to find some of those function calls for you.. 'i have these types, i want that one.. find the right function ..'
+      - the extra noise of traits makes creating new types in Rust heavier work
+      - but the ease of creating types in C++ lets you leverage the automatic searches the compiler can do more-
+      - 'say it with types' then the overload does more work for you.
   - ultimately to 'get stuff done', these IDE features seems to count for more than the language.
   - [see discussion](https://www.reddit.com/r/rust/comments/6f06ql/rust_ide/)
     - perhaps plugins for the [xi editor](https://github.com/google/xi-editor) could result in an all-rust IDE
@@ -86,20 +95,23 @@
 * [Rust's Module system](https://doc.rust-lang.org/book/crates-and-modules.html)
   - [see discussion](https://users.rust-lang.org/t/the-rust-module-system-is-too-confusing/8715)
   - [see discussion](https://gist.github.com/DanielKeep/470f4e114d28cd0c8d43)
-  - very dissapointing after the promise of escaping C++ header-files
+  - Seemed very dissapointing after the promise of escaping C++ header-files
   - combined with traits, compulsory universal deep name spacing feels like overkill
   - mental swap of absolute and relative paths 
   - can't quite remember what the optimum way of making a common set of 'usings' is (super::* ??)
   - Seemed to make moving code between locations very hard.
+  - (maybe with the glob import bugs fixed this is easier? I must re-asses)
 
 * 'can't implement other crate traits for other crate types crates' / trait impl restrictions
   - seemed to restrict extendability
-  - back to incentive to 'roll own stuff' for control, if you cant transparently extend the work of others
-  - behaviour I'm after is C++ with [UFCS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4174.pdf)
+  - back to an incentive to 'roll own stuff' for control, if you cant transparently extend the work of others
+  - **behaviour I'm after is C++ with [UFCS]**(http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4174.pdf)
+    - I originally thought rust would do this, but between various restrictions and trait-noise.. it's nowhere near.
 
 * Some conventions stab me in the eye
   - repurposing 'new' as name of [constructor](https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)) instead of an [allocation operator](http://en.cppreference.com/w/cpp/memory/new/operator_new).. 
     - for example, writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at '[tuple structs](https://doc.rust-lang.org/book/structs.html#tuple-structs)' instead.
+      - Don't like having the ambiguous draw between these two forms.
     - IMO, should have kept it as a potential [keyword](https://en.wikipedia.org/w/index.php?title=Keyword_(computer_programming)&redirect=no) and gone with 'init','create' or whatever, 
     - even T() seemed to actually work since the syntax between type & functions is unambiguous
       - Foo{..i'm a struct init..}    
