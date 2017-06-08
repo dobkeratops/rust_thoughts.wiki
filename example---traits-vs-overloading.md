@@ -27,7 +27,8 @@ Comparison of creating index operators for a 2d array type  in C++ and Rust:-
         }
     }
 
-    impl<T:Clone> ops::IndexMut<(i32,i32)> for Vec2d<T> where     Vec2d<T>:ops::Index<(i32,i32), Output=T>{ 
+    impl<T:Clone> ops::IndexMut<(i32,i32)> for Vec2d<T>
+        where Vec2d<T>:ops::Index<(i32,i32), Output=T>{ 
         fn index_mut(&mut self, ii:(i32,i32))->&mut Self::Output {
             return &mut self.data[self.linear_index(ii)];      
         }
