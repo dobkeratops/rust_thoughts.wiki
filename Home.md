@@ -82,6 +82,7 @@
 * Trait names being part of the namespacing
 * Traits being *compulsory*
   - [see discussion](https://www.reddit.com/r/rust/comments/2n6ixn/abstract_algebra_traits_escaping_the_paramter_hell/)
+  - [[example - traits vs overloading]]
   - given the compulsory directory-tree namespacing , it seems like overkill
   - What I'd have preferred is you just write 'impl Foo { fn .... }' and traits gather these
   - <code>cowboy::draw</code> example.. why not just name the functions better when there is clash
