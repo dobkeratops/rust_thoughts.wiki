@@ -99,17 +99,22 @@
   - Seemed very dissapointing after the promise of escaping C++ header-files
   - combined with traits, compulsory universal deep name spacing feels like overkill
   - mental swap of absolute and relative paths 
-  - can't quite remember what the optimum way of making a common set of 'usings' is (super::* ??)
-  - Seemed to make moving code between locations very hard.
+  - can't quite remember what the optimum way of making a common set of 'usings' is (do them all in the project root and 'use super::*' upward.. or make a 'mod common' and 'use common::*'  ??)
+  - Seemed to make moving code between locations hard.
   - (maybe with the glob import bugs fixed this is easier? I must re-asses)
+  - was kind of expecting a unified 'use/import' syntax, 
+    - 'import <module_name> [as alias]'
 
 * 'can't implement other crate traits for other crate types crates' / trait impl restrictions
+  -example - not being able to impl index<i32> for Vec, have to make a new type to do it
   - seemed to restrict extendability
   - back to an incentive to 'roll own stuff' for control, if you cant transparently extend the work of others
   - **behaviour I'm after is C++ with [UFCS]**(http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4174.pdf)
     - I originally thought rust would do this, but between various restrictions and trait-noise.. it's nowhere near.
 
 * Some conventions stab me in the eye
+  - lots of :: :: :: 
+  - in C++ overloading does a lot of the 'narrowing down' 
   - repurposing 'new' as name of [constructor](https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)) instead of an [allocation operator](http://en.cppreference.com/w/cpp/memory/new/operator_new).. 
     - for example, writing Vec3::new(x,y,z) is absolutely grotesque and had me looking at '[tuple structs](https://doc.rust-lang.org/book/structs.html#tuple-structs)' instead.
       - Don't like having the ambiguous draw between these two forms.
