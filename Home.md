@@ -11,6 +11,9 @@
   - '[everything is an expression](https://en.wikipedia.org/wiki/Expression-oriented_programming_language)'
   - [immutable](https://en.wikipedia.org/wiki/Immutable_object) by default
 
+* globals being 'unsafe'
+  - one of the fussy restrictions I do buy into, r.e. modularity & multithreading
+
 * [Match](https://doc.rust-lang.org/book/match.html)
   - combined with the above.. this is absolutely amazing
 
@@ -35,7 +38,7 @@
 
 * a few other syntax tweaks
   - [tuples](http://rustbyexample.com/primitives/tuples.html) for multiple return values/parameter grouping without needing to always name structs
-  - <code>fn foo()</code> is very easy to grep
+  - <code>fn foo()</code> makes it very easy to grep function definitions
   - better use of [] r.e. [array initialisers](http://rustbyexample.com/primitives/array.html)
 
 * Idea that safety would make collaboration easier
