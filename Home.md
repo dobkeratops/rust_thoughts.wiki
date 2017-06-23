@@ -2,6 +2,8 @@
 - see [[rust wishlist]], the features I would like to see added
 - see [[https://github.com/dobkeratops/compiler]], my own attempt at 'my perfect language' , but a single-user language is un-economical. I can use this to illustrate ideas.
 
+[[rust vs haskell]]
+
 # What I like about [Rust](https://www.rust-lang.org/en-US/) over [C++](https://en.wikipedia.org/wiki/C%2B%2B):-
 
 * nice blend of [functional](https://en.wikipedia.org/wiki/Functional_programming) & [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming) feel
