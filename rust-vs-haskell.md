@@ -12,12 +12,12 @@ What I prefer in Haskell to Rust:-
 -- rusts |x|foo(a,x) is a reasonable compromise.. only 4 extra characters. Still, either currying or 'default/named args' to leverage 'arity' would be nice.
 
 - 'where expressions'
--- i hacked these into my pet language aswell. very convenient to read and write. inverse of 'let..in'
+-- i hacked these into my pet language aswell. very convenient to read and write. inverse of 'let..in'. the ordering in an imperative language might get freaky but the greater elegance would win IMO.
 
 What I prefer in Rust over Haskell:-
 
-- no garbage collector, C++ performance
-- overall model of 'eager-eval, but with decent immutability' is a more practical compromise.
+- no garbage collector; C++ performance
+- overall model of "eager-eval, but with decent immutability" is a more practical compromise.
 - C++ derived syntax is more familiar (just allow more inference, and you wont see so many messy anglebracket-hell type signatures)
 - the fact you have C style structs with field accessors that are sane.
-- tuple accessors are handy too
+- (minor) tuple accessors are handy too
