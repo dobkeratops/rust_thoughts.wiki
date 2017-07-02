@@ -1,3 +1,8 @@
+* HKT
+  - Should be useful for generic Smart Pointers?
+  - e.g. C++ template-template parameters
+  - to mimic patterns from haskell
+
 * Placeholder Identifier, 
   - lack of IDE hence difficulty of finding library code is my biggest reason not to use rust today.
   - so improve 'ask-the-compiler' workflow until (harder) IDE support is better.
